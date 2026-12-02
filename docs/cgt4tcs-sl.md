@@ -397,7 +397,7 @@ Iz definicije sledi, da če je $s$ končna pozicija, potem velja $f_G(s) = \math
 
 ### Sprague-Grundyjeva funkcija
 
-Sprague-Grundyjeva funkcija posplošuje funkcijo $f_G$. Preden jo lahko definiramo, moramo definirati drugo funkcijo, imenovano $\operatorname{mex}: \mathcal P(\mathbb Z_{\geq 0}) \setminus \{\mathbb Z_{\geq 0}\} \to \mathbb Z_{\geq 0}$, ki jo definiramo s predpisom $\operatorname{mex}(A) = \min \{ n \in \mathbb Z_{\geq 0} : n \mathcal Notin A \}$.
+Sprague-Grundyjeva funkcija posplošuje funkcijo $f_G$. Preden jo lahko definiramo, moramo definirati drugo funkcijo, imenovano $\operatorname{mex}: \mathcal P(\mathbb Z_{\geq 0}) \setminus \{\mathbb Z_{\geq 0}\} \to \mathbb Z_{\geq 0}$, ki jo definiramo s predpisom $\operatorname{mex}(A) = \min \{ n \in \mathbb Z_{\geq 0} : n \mathcal \notin A \}$.
 
 **Naloga 2:** Izračunajte naslednje vrednosti.
 
