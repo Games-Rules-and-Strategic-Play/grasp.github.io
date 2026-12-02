@@ -385,50 +385,50 @@ $$f_G(s) = \begin{cases}
 Iz definicije sledi, da če je $s$ končna pozicija, potem velja $f_G(s) = \mathcal P$.
 
 **Naloga 1:** Za katere izmed naslednjih iger je funkcija $f_G$ injektivna? Surjektivna? Bijektivna?
-1. $S_{\{1, 2, 3\}}$
-2. $S_{\{2, 5\}}$
-3. Nim z enim kupom
-4. Nim z dvema kupoma
-5. Nim
-6. LCTR
-7. CRIM
-8. Corners
+  1. $S_{\{1, 2, 3\}}$
+  2. $S_{\{2, 5\}}$
+  3. Nim z enim kupom
+  4. Nim z dvema kupoma
+  5. Nim
+  6. LCTR
+  7. CRIM
+  8. Corners
 
 ### Sprague-Grundyjeva funkcija
 
 Sprague-Grundyjeva funkcija posplošuje funkcijo $f_G$. Preden jo lahko definiramo, moramo definirati drugo funkcijo, imenovano $\operatorname{mex}: \mathcal P(\mathbb Z_{\geq 0}) \setminus \{\mathbb Z_{\geq 0}\} \to \mathbb Z_{\geq 0}$, ki jo definiramo s predpisom $\operatorname{mex}(A) = \min \{ n \in \mathbb Z_{\geq 0} : n \mathcal Notin A \}$.
 
 **Naloga 2:** Izračunajte naslednje vrednosti.
-1. $\operatorname{mex}\{0, 1, 5 \}$
-2. $\operatorname{mex}\{ 3, 6, 7 \}$
-3. $\operatorname{mex}\{ \ \}$
-4. $\operatorname{mex}\{ 0, 2, 4 \}$
+  1. $\operatorname{mex}\{0, 1, 5 \}$
+  2. $\operatorname{mex}\{ 3, 6, 7 \}$
+  3. $\operatorname{mex}\{ \ \}$
+  4. $\operatorname{mex}\{ 0, 2, 4 \}$
 
 **Naloga 3:** Ali je funkcija $\operatorname{mex}$ injektivna? Surjektivna? Bijektivna?
 
 Sedaj lahko definiramo Grundyjevo funkcijo. Naj bo $G$ kombinatorična igra v normalni obliki in naj bo $S$ njena množica pozicij. Grundyjevo funkcijo $\mathcal G_G: S \to \mathbb Z_{\geq 0}$ definiramo kot $\mathcal G_G(s) = \operatorname{mex}\{\mathcal G_G(t) : s \to t\}$. Indeks $G$ izpustimo, kadar je obravnavana igra jasna iz konteksta.
 
 **Naloga 4:** Izračunajte naslednje vrednosti.
-1. $\mathcal G_{S_{\{1, 2, 3\}}}(n)$ za poljuben $n \in \mathbb Z_{\geq 0}$
-2. $\mathcal G_{S_{\{2, 5\}}}(n)$ za poljuben $n \in \mathbb Z_{\geq 0}$
-3. $\mathcal G_{\text{Nim}}(n)$ za poljuben $n \in \mathbb Z_{\geq 0}$
-4. $\mathcal G_{\text{Nim}}(m/n)$ za poljubna $m, n \in \mathbb Z_{\geq 0}$
-5. $\mathcal G_{\text{Nim}}(1/2/3)$
-6. $\mathcal G_{\text{Nim}}(1/3/5)$
-7. $\mathcal G_{\text{LCTR}}([n])$ za poljuben $n \in \mathbb Z_{\geq 0}$
-8. $\mathcal G_{\text{LCTR}}([5,3,2,1,1])$
-9. $\mathcal G_{\text{CRIM}}([n])$ za poljuben $n \in \mathbb Z_{\geq 0}$
-10. $\mathcal G_{\text{CRIM}}([5,3,1])$
+  1. $\mathcal G_{S_{\{1, 2, 3\}}}(n)$ za poljuben $n \in \mathbb Z_{\geq 0}$
+  2. $\mathcal G_{S_{\{2, 5\}}}(n)$ za poljuben $n \in \mathbb Z_{\geq 0}$
+  3. $\mathcal G_{\text{Nim}}(n)$ za poljuben $n \in \mathbb Z_{\geq 0}$
+  4. $\mathcal G_{\text{Nim}}(m/n)$ za poljubna $m, n \in \mathbb Z_{\geq 0}$
+  5. $\mathcal G_{\text{Nim}}(1/2/3)$
+  6. $\mathcal G_{\text{Nim}}(1/3/5)$
+  7. $\mathcal G_{\text{LCTR}}([n])$ za poljuben $n \in \mathbb Z_{\geq 0}$
+  8. $\mathcal G_{\text{LCTR}}([5,3,2,1,1])$
+  9. $\mathcal G_{\text{CRIM}}([n])$ za poljuben $n \in \mathbb Z_{\geq 0}$
+  10. $\mathcal G_{\text{CRIM}}([5,3,1])$
 
 **Naloga 5:** Za katere izmed naslednjih iger je funkcija $\mathcal G_G$ injektivna? Surjektivna? Bijektivna?
-1. $S_{\{1, 2, 3\}}$
-2. $S_{\{2, 5\}}$
-3. Nim z enim kupom
-4. Nim z dvema kupoma
-5. Nim
-6. LCTR
-7. CRIM
-8. Corners
+  1. $S_{\{1, 2, 3\}}$
+  2. $S_{\{2, 5\}}$
+  3. Nim z enim kupom
+  4. Nim z dvema kupoma
+  5. Nim
+  6. LCTR
+  7. CRIM
+  8. Corners
 
 Naslednja naloga pokaže, da lahko $\mathcal G$ razumemo kot natančnejšo različico (izboljšavo) funkcije $f$.
 
@@ -445,12 +445,12 @@ Z drugimi besedami, igralca izmenično izbereta eno izmed iger in v njej naredit
 Da bi razumeli, kako se $\mathcal G$ obnaša na disjunktivnih vsotah, moramo definirati *bitni ekskluzivni ali* (xor) $m \oplus n$ dveh nenegativnih celih števil $m$ in $n$. Operacijo $\oplus: \mathbb Z_{\geq 0} \times \mathbb Z_{\geq 0} \to \mathbb Z_{\geq 0}$ definiramo tako, da je $m \oplus n$ celo število, ki ima $k$-to dvojiško števko enako 0, če se $k$-ti dvojiški števki števil $m$ in $n$ ujemata, sicer pa ima $k$-to dvojiško števko enako 1.
 
 **Naloga 7:** Izračunajte naslednje vrednosti.
-1. $1 \oplus 2$
-2. $1 \oplus 3$
-3. $5 \oplus 5$
-4. $n \oplus n$ za poljuben $n \in \mathbb Z_{\geq 0}$
-5. $1 \oplus 2 \oplus 3$
-6. $1 \oplus 3 \oplus 5$
+  1. $1 \oplus 2$
+  2. $1 \oplus 3$
+  3. $5 \oplus 5$
+  4. $n \oplus n$ za poljuben $n \in \mathbb Z_{\geq 0}$
+  5. $1 \oplus 2 \oplus 3$
+  6. $1 \oplus 3 \oplus 5$
 
 **Izrek (Sprague (1935) in Grundy (1939)):** Naj bosta $G_1$ in $G_2$ nepristranski kombinatorični igri v normalni obliki. Tedaj velja
 
@@ -459,10 +459,10 @@ $$\mathcal G_{G_1 + G_2}(s, t) = \mathcal G_{G_1}(s) \oplus \mathcal G_{G_2}(t)$
 za vsako pozicijo $(s, t)$ igre $G_1 + G_2$.
 
 **Naloga 8:** Izračunajte Grundyjeve vrednosti naslednjih pozicij v igri Nim. Katere pozicije so zmagovalne? Katere so izgubljene?
-1. $1/2/3$
-2. $1/3/5$
-3. $1/3/5/7$
-4. $8/25/37/50$
+  1. $1/2/3$
+  2. $1/3/5$
+  3. $1/3/5/7$
+  4. $8/25/37/50$
 
 ### Zaključek
 
