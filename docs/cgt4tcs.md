@@ -366,3 +366,104 @@ $$\{(x, y) \in \mathbb Z_{\geq 0}^2 : 1 \leq x-y \leq 3\}.$$
 ### Conclusion
 
 We have seen that sets and relations can be used to describe partitions as well as the positions and moves in any combinatorial game. In coming modules, be on the lookout for additional applications of these notions to the combinatorial games we study.
+
+## Module 4
+
+In this module, we will see some examples illustrating how functions are used in the context of combinatorial games. 
+
+### The $\mathcal P/\mathcal N$-function
+
+Earlier, we saw that in any normal-form combinatorial game $G$, each position is either winning ($\n$) or losing ($\p$). In other words, if $S$ is the set of positions of $G$, then there is a function $f_G: S \to \{ \n, \p \}$ such that if $s \in S$ then $f(s) = \n$ if the next player has a winning strategy on $s$, while $f(s) = \p$ if the previous player has a winning strategy on $s$. 
+
+Recall that for two positions $s$ and $t$ of $G$, we write $s \to t$ if there is a move from $s$ to $t$. Recall as well that $f_G$ can be recursively defined by 
+
+$$f_G(s) = \begin{cases} 
+\n & \text{if there is } t \in S \text{ such that } s \to t \text{ and } f_G(t) = \p \\
+\p & \text{otherwise}   
+\end{cases}.$$
+
+It follows from the definition that if $s$ is terminal, then $f_G(s) = \p$. 
+
+**Exercise 1:** For which of the following games is $f_G$ injective? Surjective? Bijective? 
+1. $S_{\{1, 2, 3\}}$
+2. $S_{\{2, 5\}}$
+3. One-pile Nim
+4. Two-pile Nim
+5. Nim
+6. LCTR
+7. CRIM
+8. Corners
+
+### The Sprague-Grundy function
+
+The Sprague-Grundy function generalizes $f_G$. Before we can define it, we need to define a different function called $\operatorname{mex}: \mathcal P(\mathbb Z_{\geq 0}) \setminus \{\mathbb Z_{\geq 0}\} \to \mathbb Z_{\geq 0}$ which we define by $\operatorname{mex}(A) = \min \{ n \in \mathbb Z_{\geq 0} : n \notin A \}$. 
+
+**Exercise 2:** Compute the following. 
+1. $\operatorname{mex}\{0, 1, 5 \}$
+2. $\operatorname{mex}\{ 3, 6, 7 \}$
+3. $\operatorname{mex}\{ \ \}$
+4. $\operatorname{mex}\{ 0, 2, 4 \}$
+
+**Exercise 3:** Is $\operatorname{mex}$ injective? Surjective? Bijective? 
+
+We are now able to define the Grundy function. Let $G$ be a normal-form combinatorial game and let $S$ be its set of positions. We define the Grundy function $\mathcal G_G: S \to \mathbb Z_{\geq 0}$ by $\mathcal G_G(s) = \operatorname{mex}\{\mathcal G_G(t) : s \to t\}$. We omit the subscript $G$ when the game under consideration is clear from context. 
+
+**Exercise 4:** Compute the following. 
+1. $\mathcal G_{S_{\{1, 2, 3\}}}(n)$ for any $n \in \mathbb Z_{\geq 0}$ 
+2. $\mathcal G_{S_{\{2, 5\}}}(n)$ for any $n \in \mathbb Z_{\geq 0}$ 
+3. $\mathcal G_{\text{Nim}}(n)$ for any $n \in \mathbb Z_{\geq 0}$ 
+4. $\mathcal G_{\text{Nim}}(m/n)$ for any $m, n \in \mathbb Z_{\geq 0}$ 
+5. $\mathcal G_{\text{Nim}}(1/2/3)$ 
+6. $\mathcal G_{\text{Nim}}(1/3/5)$ 
+7. $\mathcal G_{\text{LCTR}}([n])$ for any $n \in \mathbb Z_{\geq 0}$
+8. $\mathcal G_{\text{LCTR}}([5,3,2,1,1])$
+9. $\mathcal G_{\text{CRIM}}([n])$ for any $n \in \mathbb Z_{\geq 0}$
+10. $\mathcal G_{\text{CRIM}}([5,3,1])$ 
+
+**Exercise 5:** For which of the following games is $\mathcal G_G$ injective? Surjective? Bijective? 
+1. $S_{\{1, 2, 3\}}$
+2. $S_{\{2, 5\}}$
+3. One-pile Nim
+4. Two-pile Nim
+5. Nim
+6. LCTR
+7. CRIM
+8. Corners
+
+The next exercise shows that $\mathcal G$ can be understood as refining $f$. 
+
+**Exercise 6:** Explain why $\mathcal G_G(s) = 0$ if and only if $f_G(s) = \p$. 
+
+### The Sprague-Grundy Theorem
+
+The function $\mathcal G$ is interesting in the sense that it refines $f$. The reason it is important is that it makes it *much* easier to compute $\mathcal G$ on disjunctive sums of games. Recall that if $G_1$ and $G_2$ are normal-form combinatorial games with positions $S_1$ and $S_2$ respectively, then we can define the *disjunctive sum* $G_1 + G_2$ of $G_1$ and $G_2$ to be the game having positions $S_1 \times S_2$ and $(s_1, s_2) \to (t_1, t_2)$ where either $s_1 \to t_1$ and $s_2 = t_2$, or $s_1 = t_1$ and $s_2 \to t_2$. Formally, 
+
+$$(s_1, s_2) \to (t_1, t_2) \Leftrightarrow (s_1 \to t_1 \wedge s_2 = t_2) \vee (s_1 = t_1 \wedge s_2 \to t_2).$$
+
+In other words, players take turns choosing a game and then making a move in that game. For example, Nim on $k$ heaps is just the disjunctive sum of $k$ games of one-heap Nim. 
+
+In order to understand how $\mathcal G$ behaves on disjunctive sums, we need to define the *bitwise xor* $m \oplus n$ of two nonnegative integers $m$ and $n$. Define $\oplus: \mathbb Z_{\geq 0} \times \mathbb Z_{\geq 0} \to \mathbb Z_{\geq 0}$ by taking $m \oplus n$ to be the integer having $k$th binary digit 0 if the $k$th binary digits of $m$ and $n$ agree, and having $k$th binary digit 1 otherwise. 
+
+**Exercise 7:** Compute the following. 
+1. $1 \oplus 2$ 
+2. $1 \oplus 3$ 
+3. $5 \oplus 5$ 
+4. $n \oplus n$ for any $n \in \mathbb Z_{\geq 0}$
+5. $1 \oplus 2 \oplus 3$ 
+6. $1 \oplus 3 \oplus 5$ 
+
+**Theorem (Sprague (1935) and Grundy (1939)):** Let $G_1$ and $G_2$ be impartial normal-form combinatorial games. Then 
+
+$$\mathcal G_{G_1 + G_2}(s, t) = \mathcal G_{G_1}(s) \oplus \mathcal G_{G_2}(t)$$
+
+for every position $(s, t)$ of $G_1 + G_2$. 
+
+**Exercise 8:** Compute the Grundy values of the following positions in Nim. Which positions are winning? Which are losing? 
+1. $1/2/3$
+2. $1/3/5$
+3. $1/3/5/7$
+4. $8/25/37/50$
+
+### Conclusion
+
+We have seen that certain functions, such as $f, \operatorname{mex}, \oplus$, and $\mathcal G$, are useful in analyzing impartial normal-form combinatorial games. This is just one of the many ways that functions play important roles in mathematics and the physical and social sciences.
