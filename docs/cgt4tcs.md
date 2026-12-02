@@ -373,16 +373,16 @@ In this module, we will see some examples illustrating how functions are used in
 
 ### The $\mathcal P/\mathcal N$-function
 
-Earlier, we saw that in any normal-form combinatorial game $G$, each position is either winning ($\n$) or losing ($\p$). In other words, if $S$ is the set of positions of $G$, then there is a function $f_G: S \to \{ \n, \p \}$ such that if $s \in S$ then $f(s) = \n$ if the next player has a winning strategy on $s$, while $f(s) = \p$ if the previous player has a winning strategy on $s$. 
+Earlier, we saw that in any normal-form combinatorial game $G$, each position is either winning ($\mathcal N$) or losing ($\mathcal P$). In other words, if $S$ is the set of positions of $G$, then there is a function $f_G: S \to \{ \mathcal N, \mathcal P \}$ such that if $s \in S$ then $f(s) = \mathcal N$ if the next player has a winning strategy on $s$, while $f(s) = \mathcal P$ if the previous player has a winning strategy on $s$. 
 
 Recall that for two positions $s$ and $t$ of $G$, we write $s \to t$ if there is a move from $s$ to $t$. Recall as well that $f_G$ can be recursively defined by 
 
 $$f_G(s) = \begin{cases} 
-\n & \text{if there is } t \in S \text{ such that } s \to t \text{ and } f_G(t) = \p \\
-\p & \text{otherwise}   
+\mathcal N & \text{if there is } t \in S \text{ such that } s \to t \text{ and } f_G(t) = \mathcal P \\
+\mathcal P & \text{otherwise}   
 \end{cases}.$$
 
-It follows from the definition that if $s$ is terminal, then $f_G(s) = \p$. 
+It follows from the definition that if $s$ is terminal, then $f_G(s) = \mathcal P$. 
 
 **Exercise 1:** For which of the following games is $f_G$ injective? Surjective? Bijective? 
 1. $S_{\{1, 2, 3\}}$
@@ -396,7 +396,7 @@ It follows from the definition that if $s$ is terminal, then $f_G(s) = \p$.
 
 ### The Sprague-Grundy function
 
-The Sprague-Grundy function generalizes $f_G$. Before we can define it, we need to define a different function called $\operatorname{mex}: \mathcal P(\mathbb Z_{\geq 0}) \setminus \{\mathbb Z_{\geq 0}\} \to \mathbb Z_{\geq 0}$ which we define by $\operatorname{mex}(A) = \min \{ n \in \mathbb Z_{\geq 0} : n \notin A \}$. 
+The Sprague-Grundy function generalizes $f_G$. Before we can define it, we need to define a different function called $\operatorname{mex}: \mathcal P(\mathbb Z_{\geq 0}) \setminus \{\mathbb Z_{\geq 0}\} \to \mathbb Z_{\geq 0}$ which we define by $\operatorname{mex}(A) = \min \{ n \in \mathbb Z_{\geq 0} : n \mathcal Notin A \}$. 
 
 **Exercise 2:** Compute the following. 
 1. $\operatorname{mex}\{0, 1, 5 \}$
@@ -432,7 +432,7 @@ We are now able to define the Grundy function. Let $G$ be a normal-form combinat
 
 The next exercise shows that $\mathcal G$ can be understood as refining $f$. 
 
-**Exercise 6:** Explain why $\mathcal G_G(s) = 0$ if and only if $f_G(s) = \p$. 
+**Exercise 6:** Explain why $\mathcal G_G(s) = 0$ if and only if $f_G(s) = \mathcal P$. 
 
 ### The Sprague-Grundy Theorem
 
