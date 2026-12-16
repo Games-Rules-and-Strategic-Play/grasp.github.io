@@ -5,8 +5,7 @@ on:
     branches:
       - main
 
-# Required by the GitHub Pages deployment job below. The self-hosted deployment
-# continues to use the repository checkout and does not need additional access.
+# Required by the GitHub Pages deployment job below. The self-hosted deployment continues to use the repository checkout and does not need additional access.
 permissions:
   contents: read
   pages: write
