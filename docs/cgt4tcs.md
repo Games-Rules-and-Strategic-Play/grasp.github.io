@@ -475,11 +475,10 @@ For the past two months, we have been exploring combinatorial games on integer p
 ### Young's lattice
 
 What does it mean to say that one partition is smaller than another? There are many possible answers, but a natural one is that the Young diagram of the smaller should "fit" into the Young diagram of the larger. For example, $[7,4,4,2,1,1] \leq [8, 8, 4, 3,1,1,1]$, as shown below by their Young diagrams. However, $[7,4,4,3,1,1]$ and $[8, 8, 4, 2,1,1,1]$ are not comparable. 
-
 <svg viewBox="0 0 540 215" width="100%" style="max-width: 560px; font-family: system-ui, -apple-system, sans-serif; font-size: 12px;">
   <g transform="translate(10, 26)">
-    <text x="0" y="-10" font-weight="600" fill="#1e293b">[7,4,4,2,1,1] ≤ [8,8,4,3,1,1,1]</text>
-    <g stroke="#334155" stroke-width="1.2">
+    <text x="0" y="-10" font-weight="600" fill="#767676">[7,4,4,2,1,1] ≤ [8,8,4,3,1,1,1]</text>
+    <g stroke="#475569" stroke-width="1.2">
       <rect x="0" y="0" width="18" height="18" fill="#93c5fd"/><rect x="18" y="0" width="18" height="18" fill="#93c5fd"/><rect x="36" y="0" width="18" height="18" fill="#93c5fd"/><rect x="54" y="0" width="18" height="18" fill="#93c5fd"/><rect x="72" y="0" width="18" height="18" fill="#93c5fd"/><rect x="90" y="0" width="18" height="18" fill="#93c5fd"/><rect x="108" y="0" width="18" height="18" fill="#93c5fd"/><rect x="126" y="0" width="18" height="18" fill="#ffffff"/>
       <rect x="0" y="18" width="18" height="18" fill="#93c5fd"/><rect x="18" y="18" width="18" height="18" fill="#93c5fd"/><rect x="36" y="18" width="18" height="18" fill="#93c5fd"/><rect x="54" y="18" width="18" height="18" fill="#93c5fd"/><rect x="72" y="18" width="18" height="18" fill="#ffffff"/><rect x="90" y="18" width="18" height="18" fill="#ffffff"/><rect x="108" y="18" width="18" height="18" fill="#ffffff"/><rect x="126" y="18" width="18" height="18" fill="#ffffff"/>
       <rect x="0" y="36" width="18" height="18" fill="#93c5fd"/><rect x="18" y="36" width="18" height="18" fill="#93c5fd"/><rect x="36" y="36" width="18" height="18" fill="#93c5fd"/><rect x="54" y="36" width="18" height="18" fill="#93c5fd"/>
@@ -488,14 +487,14 @@ What does it mean to say that one partition is smaller than another? There are m
       <rect x="0" y="90" width="18" height="18" fill="#93c5fd"/>
       <rect x="0" y="108" width="18" height="18" fill="#ffffff"/>
     </g>
-    <rect x="0" y="140" width="12" height="12" fill="#93c5fd" stroke="#334155" stroke-width="1"/>
-    <text x="18" y="150" fill="#334155">[7,4,4,2,1,1] (fits inside)</text>
-    <rect x="0" y="158" width="12" height="12" fill="#ffffff" stroke="#334155" stroke-width="1"/>
-    <text x="18" y="168" fill="#334155">extra cells of [8,8,4,3,1,1,1]</text>
+    <rect x="0" y="140" width="12" height="12" fill="#93c5fd" stroke="#475569" stroke-width="1"/>
+    <text x="18" y="150" fill="#767676">[7,4,4,2,1,1] (fits inside)</text>
+    <rect x="0" y="158" width="12" height="12" fill="#ffffff" stroke="#475569" stroke-width="1"/>
+    <text x="18" y="168" fill="#767676">extra cells of [8,8,4,3,1,1,1]</text>
   </g>
   <g transform="translate(275, 26)">
-    <text x="0" y="-10" font-weight="600" fill="#1e293b">[7,4,4,3,1,1] and [8,8,4,2,1,1,1] (incomparable)</text>
-    <g stroke="#334155" stroke-width="1.2">
+    <text x="0" y="-10" font-weight="600" fill="#767676">[7,4,4,3,1,1] and [8,8,4,2,1,1,1] (incomparable)</text>
+    <g stroke="#475569" stroke-width="1.2">
       <rect x="0" y="0" width="18" height="18" fill="#e2e8f0"/><rect x="18" y="0" width="18" height="18" fill="#e2e8f0"/><rect x="36" y="0" width="18" height="18" fill="#e2e8f0"/><rect x="54" y="0" width="18" height="18" fill="#e2e8f0"/><rect x="72" y="0" width="18" height="18" fill="#e2e8f0"/><rect x="90" y="0" width="18" height="18" fill="#e2e8f0"/><rect x="108" y="0" width="18" height="18" fill="#e2e8f0"/><rect x="126" y="0" width="18" height="18" fill="#93c5fd"/>
       <rect x="0" y="18" width="18" height="18" fill="#e2e8f0"/><rect x="18" y="18" width="18" height="18" fill="#e2e8f0"/><rect x="36" y="18" width="18" height="18" fill="#e2e8f0"/><rect x="54" y="18" width="18" height="18" fill="#e2e8f0"/><rect x="72" y="18" width="18" height="18" fill="#93c5fd"/><rect x="90" y="18" width="18" height="18" fill="#93c5fd"/><rect x="108" y="18" width="18" height="18" fill="#93c5fd"/><rect x="126" y="18" width="18" height="18" fill="#93c5fd"/>
       <rect x="0" y="36" width="18" height="18" fill="#e2e8f0"/><rect x="18" y="36" width="18" height="18" fill="#e2e8f0"/><rect x="36" y="36" width="18" height="18" fill="#e2e8f0"/><rect x="54" y="36" width="18" height="18" fill="#e2e8f0"/>
@@ -504,10 +503,10 @@ What does it mean to say that one partition is smaller than another? There are m
       <rect x="0" y="90" width="18" height="18" fill="#e2e8f0"/>
       <rect x="0" y="108" width="18" height="18" fill="#93c5fd"/>
     </g>
-    <rect x="0" y="140" width="12" height="12" fill="#fca5a5" stroke="#334155" stroke-width="1"/>
-    <text x="18" y="150" fill="#334155">only in [7,4,4,3,1,1]</text>
-    <rect x="0" y="158" width="12" height="12" fill="#93c5fd" stroke="#334155" stroke-width="1"/>
-    <text x="18" y="168" fill="#334155">only in [8,8,4,2,1,1,1]</text>
+    <rect x="0" y="140" width="12" height="12" fill="#fca5a5" stroke="#475569" stroke-width="1"/>
+    <text x="18" y="150" fill="#767676">only in [7,4,4,3,1,1]</text>
+    <rect x="0" y="158" width="12" height="12" fill="#93c5fd" stroke="#475569" stroke-width="1"/>
+    <text x="18" y="168" fill="#767676">only in [8,8,4,2,1,1,1]</text>
   </g>
 </svg>
 
