@@ -467,3 +467,47 @@ for every position $(s, t)$ of $G_1 + G_2$.
 ### Conclusion
 
 We have seen that certain functions, such as $f, \operatorname{mex}, \oplus$, and $\mathcal G$, are useful in analyzing impartial normal-form combinatorial games. This is just one of the many ways that functions play important roles in mathematics and the physical and social sciences.
+
+## Module 5: Young's Lattice
+
+For the past two months, we have been exploring combinatorial games on integer partitions. In this module, we will see that the set of integer partitions forms a lattice under a natural partial order relation. 
+
+### Young's lattice
+
+What does it mean to say that one partition is smaller than another? There are many possible answers, but a natural one is that the Young diagram of the smaller should "fit" into the Young diagram of the larger. For example, $[7,4,4,2,1,1] \leq [8, 8, 4, 3,1,1,1]$, as shown below by their Young diagrams. However, $[7,4,4,3,1,1]$ and $[8, 8, 4, 2,1,1,1]$ are not comparable. 
+
+![Young diagrams](pttns1)
+
+More rigorously, if $\mu = [\mu_1, \dots, \mu_k]$ and $\lambda = [\lambda_1, \dots, \lambda_\ell]$ then we define $\mu \leq \lambda$ whenever $k \leq \ell$ and $\mu_j \leq \lambda_j$ for $1 \leq j \leq k$. 
+
+**Exercise 1:** Suppose $\mu \vdash m$ and $\lambda \vdash n$. What can be said about $m$ and $n$? Explain. 
+
+**Exercise 2:** What is the contrapositive of the answer to Exercise 1? Is the converse true? 
+
+**Exercise 3:** Suppose $\mu$ and $\lambda$ are both partitions of a nonnegative integer $n$. Is it possible to have $\mu \leq \lambda$? If so, under what circumstances? Explain. 
+
+**Exercise 4:** Show that $\le$ as defined above satisfies the properties of a partial order. 
+
+We use $\mathbb Y$ to denote both the set of integer partitions and the partial order on that set defined by $\le$. 
+
+A *cover* in a poset $P$ is a pair of elements $x$ and $y$ of $P$ such that $x < y$ and if $x \leq z \leq y$ then $z = x$ or $z = y$. In other words, there are no elements of $P$ strictly "between" $x$ and $y$. In this case we write $x \lessdot y$ and say that $y$ *covers* $x$.  
+
+**Exercise 5:** Suppose that $\mu \lessdot \lambda$ in $\mathbb Y$. How are $\mu$ and $\lambda$ related to each other? 
+
+**Exercise 6:** Find all partitions that cover and are covered by $[6,6,3,3,3,1]$. 
+
+**Exercise 7:** Given $\lambda \in \mathbb Y$, describe the number of elements of $\mathbb Y$ covered by $\lambda$ and the number of elements of $\mathbb Y$ that cover $\lambda$. 
+
+**Exercise 8:** Draw the Hasse diagram of the subposet of $\mathbb Y$ consisting of all partitions of integers from 0 to 5. 
+
+**Exercise 9:** Draw the Hasse diagram of the subposet of $\mathbb Y$ consisting of all partitions smaller than $[4,3,2,1]$. 
+
+A poset $P$ is *graded* if there is a function $\rho: P \to \mathbb N$ such that for $x, y \in P$, if $x \leq y$ then $\rho(x) \leq \rho(y)$. Furthermore, if $x \lessdot y$ then $\rho(y) = \rho(x) + 1$. 
+
+**Exercise 10:** Show that $\mathbb Y$ is graded. 
+
+**Exercise 11:** Show that $\mathbb Y$ forms a lattice. What are the meet and join of two partitions? 
+
+### Conclusion
+
+We have seen that the set of partitions forms a lattice in a natural way. There is much more than can be said about $\mathbb Y$. It is deeply connected to important areas of algebraic combinatorics, specifically the representation theory of the symmetric group. If you're curious about these topics, look them up or come talk to me.

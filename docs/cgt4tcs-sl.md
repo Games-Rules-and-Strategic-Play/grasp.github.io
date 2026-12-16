@@ -473,3 +473,47 @@ za vsako pozicijo $(s, t)$ igre $G_1 + G_2$.
 ### Zaključek
 
 Videli smo, da so nekatere funkcije, kot so $f, \operatorname{mex}, \oplus$ in $\mathcal G$, uporabne pri analizi nepristranskih kombinatoričnih iger v normalni obliki. To je le eden izmed mnogih načinov, kako imajo funkcije pomembno vlogo v matematiki ter naravoslovnih in družboslovnih znanostih.
+
+## Modul 5: Youngova mreža
+
+Zadnja dva meseca smo raziskovali kombinatorične igre na celoštevilskih particijah. V tem modulu bomo videli, da množica celoštevilskih particij tvori mrežo glede na naravno relacijo delne urejenosti.
+
+### Youngova mreža
+
+Kaj pomeni reči, da je ena particija manjša od druge? Obstaja veliko možnih odgovorov, vendar je naraven odgovor ta, da se mora Youngov diagram manjše particije »prilegati« v Youngov diagram večje. Na primer, $[7,4,4,2,1,1] \leq [8, 8, 4, 3,1,1,1]$, kot je prikazano spodaj z njunima Youngovima diagramoma. Vendar pa $[7,4,4,3,1,1]$ in $[8, 8, 4, 2,1,1,1]$ nista primerljivi.
+
+![Youngova diagrama]
+
+Bolj strogo: če sta $\mu = [\mu_1, \dots, \mu_k]$ in $\lambda = [\lambda_1, \dots, \lambda_\ell]$, potem definiramo $\mu \leq \lambda$ natanko tedaj, ko velja $k \leq \ell$ in $\mu_j \leq \lambda_j$ za $1 \leq j \leq k$.
+
+**Naloga 1:** Denimo, da velja $\mu \vdash m$ in $\lambda \vdash n$. Kaj lahko povemo o $m$ in $n$? Pojasnite.
+
+**Naloga 2:** Kakšna je kontrapozicija odgovora na Nalogo 1? Ali velja obrat?
+
+**Naloga 3:** Denimo, da sta $\mu$ in $\lambda$ obe particiji nenegativnega celega števila $n$. Ali je mogoče, da velja $\mu \leq \lambda$? Če je, pod kakšnimi pogoji? Pojasnite.
+
+**Naloga 4:** Pokažite, da zgoraj definirana relacija $\le$ zadošča lastnostim delne urejenosti.
+
+Z $\mathbb Y$ označimo tako množico celoštevilskih particij kot tudi delno urejenost na tej množici, definirano z $\le$.
+
+*Pokritje* v delno urejeni množici $P$ je par elementov $x$ in $y$ iz $P$, za katera velja $x < y$ in iz $x \leq z \leq y$ sledi $z = x$ ali $z = y$. Z drugimi besedami, v $P$ ni nobenega elementa strogo »med« $x$ in $y$. V tem primeru pišemo $x \lessdot y$ in rečemo, da $y$ *pokriva* $x$.
+
+**Naloga 5:** Denimo, da v $\mathbb Y$ velja $\mu \lessdot \lambda$. Kako sta $\mu$ in $\lambda$ povezani med seboj?
+
+**Naloga 6:** Poiščite vse particije, ki pokrivajo $[6,6,3,3,3,1]$, in vse particije, ki jih $[6,6,3,3,3,1]$ pokriva.
+
+**Naloga 7:** Za dano particijo $\lambda \in \mathbb Y$ opišite število elementov množice $\mathbb Y$, ki jih $\lambda$ pokriva, in število elementov množice $\mathbb Y$, ki pokrivajo $\lambda$.
+
+**Naloga 8:** Narišite Hassejev diagram podurejene množice v $\mathbb Y$, ki jo sestavljajo vse particije celih števil od 0 do 5.
+
+**Naloga 9:** Narišite Hassejev diagram podurejene množice v $\mathbb Y$, ki jo sestavljajo vse particije, manjše od $[4,3,2,1]$.
+
+Delno urejena množica $P$ je *graduirana*, če obstaja funkcija $\rho: P \to \mathbb N$, tako da za $x, y \in P$ iz $x \leq y$ sledi $\rho(x) \leq \rho(y)$. Poleg tega iz $x \lessdot y$ sledi $\rho(y) = \rho(x) + 1$.
+
+**Naloga 10:** Pokažite, da je $\mathbb Y$ graduirana.
+
+**Naloga 11:** Pokažite, da $\mathbb Y$ tvori mrežo. Kaj sta infimum (meet) in supremum (join) dveh particij?
+
+### Zaključek
+
+Videli smo, da množica particij na naraven način tvori mrežo. O $\mathbb Y$ bi lahko povedali še veliko več. Globoko je povezana s pomembnimi področji algebraične kombinatorike, natančneje s teorijo upodobitev simetrične grupe. Če vas te teme zanimajo, jih poiščite v literaturi ali pa se oglasite na pogovor.
