@@ -512,7 +512,7 @@ What does it mean to say that one partition is smaller than another? There are m
 
 More rigorously, if $\mu = [\mu_1, \dots, \mu_k]$ and $\lambda = [\lambda_1, \dots, \lambda_\ell]$ then we define $\mu \leq \lambda$ whenever $k \leq \ell$ and $\mu_j \leq \lambda_j$ for $1 \leq j \leq k$. 
 
-**Exercise 1:** Suppose $\mu \vdash m$ and $\lambda \vdash n$. What can be said about $m$ and $n$? Explain. 
+**Exercise 1:** Suppose $\mu \vdash m$ and $\lambda \vdash n$ and $\mu\leq\lambda$. What can be said about $m$ and $n$? Explain. 
 
 **Exercise 2:** What is the contrapositive of the answer to Exercise 1? Is the converse true? 
 

@@ -518,7 +518,7 @@ Kaj pomeni reči, da je ena particija manjša od druge? Obstaja veliko možnih o
 
 Bolj strogo: če sta $\mu = [\mu_1, \dots, \mu_k]$ in $\lambda = [\lambda_1, \dots, \lambda_\ell]$, potem definiramo $\mu \leq \lambda$ natanko tedaj, ko velja $k \leq \ell$ in $\mu_j \leq \lambda_j$ za $1 \leq j \leq k$.
 
-**Naloga 1:** Denimo, da velja $\mu \vdash m$ in $\lambda \vdash n$. Kaj lahko povemo o $m$ in $n$? Pojasnite.
+**Naloga 1:** Denimo, da velja $\mu \vdash m$ in $\lambda \vdash n$ in $\mu\leq\lambda$. Kaj lahko povemo o $m$ in $n$? Pojasnite.
 
 **Naloga 2:** Kakšna je kontrapozicija odgovora na Nalogo 1? Ali velja obrat?
 
