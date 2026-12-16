@@ -1,9 +1,16 @@
-name: Build and Deploy to Server
+name: Build and Deploy
 
 on:
   push:
     branches:
       - main
+
+# Required by the GitHub Pages deployment job below. The self-hosted deployment
+# continues to use the repository checkout and does not need additional access.
+permissions:
+  contents: read
+  pages: write
+  id-token: write
 
 jobs:
   build-and-deploy:
@@ -30,3 +37,45 @@ jobs:
           
           # Copy new site files
           cp -r site/* /var/www/grasp-lab/
+
+  build-github-pages:
+    runs-on: ubuntu-latest
+    env:
+      # This is a project Pages site: <organization>.github.io/<repository>/
+      SITE_URL: https://games-rules-and-strategic-play.github.io/grasp.github.io/
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v5
+
+      - name: Install dependencies
+        run: pip install mkdocs-material mkdocs-bibtex
+
+      - name: Build site
+        run: mkdocs build --strict
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy-github-pages:
+    needs: build-github-pages
+    runs-on: ubuntu-latest
+    concurrency:
+      group: github-pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

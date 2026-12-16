@@ -1,5 +1,7 @@
 site_name: GRASP Lab
-site_url: http://grasp.famnit.upr.si
+# Defaults to the FAMNIT site so the existing self-hosted deployment keeps its
+# current canonical URLs.  The GitHub Pages workflow overrides this value.
+site_url: !ENV [SITE_URL, "http://grasp.famnit.upr.si"]
 
 theme:
   name: material
